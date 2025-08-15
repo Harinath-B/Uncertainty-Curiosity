@@ -1,0 +1,9 @@
+__pycache__
+diss-env-jun-13-claude
+logs
+results
+temp*
+*-env
+*logs
+*results
+*.png
